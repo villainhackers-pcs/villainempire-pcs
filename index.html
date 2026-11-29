@@ -3,7 +3,10 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta charset="UTF-8" />
+  <meta name="google-adsense-account" content="ca-pub-4299674382336569">
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4299674382336569" crossorigin="anonymous"></script>
   <title>Listings | VILLAIN INDUSTRY</title>
   <style>
     * { margin:0; padding:0; }
@@ -76,7 +79,11 @@
     /* Navigation */
     nav { display:flex; gap:15px; margin-top:15px; }
     nav a { color:#00ff41; text-decoration:none; padding:8px 15px; border:1px solid rgba(0,255,65,0.3); border-radius:4px; transition:all 0.3s; font-size:14px; }
-    nav a:hover { background:#00ff41; color:#0a0e15; border-color:#961113; box-shadow:0 0 15px rgba(0,255,65,0.6); }  
+    nav a:hover { background:#00ff41; color:#0a0e15; border-color:#961113; box-shadow:0 0 15px rgba(0,255,65,0.6); }
+    .plain-card-link { text-decoration:none; color:inherit; }
+    .youtube-subscribe { margin:10px 0; }
+    .social-link { color:#1eb44e; text-decoration:none; border:1px solid rgba(0,255,65,0.3); padding:10px 20px; border-radius:4px; display:inline-block; margin-top:10px; transition:all 0.3s; }
+    .social-link + .social-link { margin-left:10px; }
   </style>
 </head>
 <body>
@@ -84,7 +91,7 @@
 <canvas id="matrix-canvas"></canvas>
 <header>
   <div class="header-top">
-    <img src="https://raw.githubusercontent.com/villainhackers-pcs/villainempire-pcs/main/villain%20hackers.webp" alt="Villain Hackers logo" class="site-logo" />
+    <img src="villain.jpg" alt="Villain Hackers logo" class="site-logo" />
     <div>
       <h1>VILLAIN HACKERS</h1>
     </div>
@@ -98,7 +105,7 @@
     <a href="contact.html">Contact</a>
   </nav>
   <div class="owner-card">
-    <img src="https://github.com/villainhackers-pcs/villainempire-pcs/blob/main/owner2.jpg?raw=true" alt="Owner" class="owner-photo">
+    <img src="owner%20(2).JPG" alt="Owner" class="owner-photo">
     <div class="owner-info">
       <p class="owner-name">PREMCHANDRA SINGH JATAV</p>
       <p class="owner-title">Founder & Security Expert</p>
@@ -121,7 +128,7 @@
 
 
   <div class="grid" id="listings">
-    <a href="web-audit.html" style="text-decoration:none; color:inherit;">
+    <a href="web-audit.html" class="plain-card-link">
       <div class="card web">Web App Vulnerability Audit</div>
     </a>
     <div class="card network">Corporate Network Pen Test</div>
@@ -135,7 +142,7 @@
   <h2>Watch: Our YouTube Channel</h2>
 
   <!-- YouTube subscribe button (replace YOUR_CHANNEL_ID below) -->
-  <div style="margin:10px 0">
+  <div class="youtube-subscribe">
     <script src="https://apis.google.com/js/platform.js"></script>
     <div class="g-ytsubscribe" data-channelid="UClk16hQnwL6N2Nr0Et4pWaQ" data-layout="default" data-count="default"></div>
   </div>
@@ -157,9 +164,9 @@
 <section class="yt-section" id="instagram">
   <h2>Visit our  Instagram page </h2>
   <p>Connect with us on Instagram for security tips and updates.</p>
-  <a href="https://www.instagram.com/mr_devil_villain_/" target="_blank" style="color:#1eb44e; text-decoration:none; border:1px solid rgba(0,255,65,0.3); padding:10px 20px; border-radius:4px; display:inline-block; margin-top:10px; transition:all 0.3s;">Visit Instagram</a>
-  <a href="https://chat.whatsapp.com/CBvP9TWgeMeC0PoM2JlXer" target="_blank" style="color:#1eb44e; text-decoration:none; border:1px solid rgba(0,255,65,0.3); padding:10px 20px; border-radius:4px; display:inline-block; margin-top:10px; margin-left:10px; transition:all 0.3s;">Join WhatsApp Community</a>
-  <a href="https://whatsapp.com/channel/0029Vb7PfuMKQuJFUUPxfy2p" target="_blank" style="color:#1eb44e; text-decoration:none; border:1px solid rgba(0,255,65,0.3); padding:10px 20px; border-radius:4px; display:inline-block; margin-top:10px; margin-left:10px; transition:all 0.3s;">Join WhatsApp Channel</a>
+  <a href="https://www.instagram.com/mr_devil_villain_/" target="_blank" rel="noopener noreferrer" class="social-link">Visit Instagram</a>
+  <a href="https://chat.whatsapp.com/CBvP9TWgeMeC0PoM2JlXer" target="_blank" rel="noopener noreferrer" class="social-link">Join WhatsApp Community</a>
+  <a href="https://whatsapp.com/channel/0029Vb7PfuMKQuJFUUPxfy2p" target="_blank" rel="noopener noreferrer" class="social-link">Join WhatsApp Channel</a>
 </section>
 
 <footer>
@@ -182,7 +189,7 @@
     const container = document.getElementById('yt-videos');
 
     if(!API_KEY || API_KEY.startsWith('YOUR_')){
-      container.innerHTML = '<p style="color:#00ff41; text-shadow:0 0 8px rgba(0,255,65,0.6); font-size:16px;"><strong>VILLAIN HACKER ON YOUTUBE <a href="https://www.youtube.com/channel/'+CHANNEL_ID+'" target="_blank" style="color:#00ff41; text-decoration:underline; cursor:pointer;">CLICK HERE</a></strong></p>';
+      container.innerHTML = '<p style="color:#00ff41; text-shadow:0 0 8px rgba(0,255,65,0.6); font-size:16px;"><strong>VILLAIN HACKER ON YOUTUBE <a href="https://www.youtube.com/channel/'+CHANNEL_ID+'" target="_blank" rel="noopener noreferrer" style="color:#00ff41; text-decoration:underline; cursor:pointer;">CLICK HERE</a></strong></p>';
       return;
     }
 
@@ -192,9 +199,8 @@
       .then(data=>{
         const uploads = data.items && data.items[0] && data.items[0].contentDetails && data.items[0].contentDetails.relatedPlaylists && data.items[0].contentDetails.relatedPlaylists.uploads;
         if(!uploads) throw new Error('Uploads playlist not found');
-        return fetch(`https://www.googleapis.com/youtube/v3/playlistItems?part=snippet&playlistId=${uploads}&maxResults=${MAX}&key=${API_KEY}`);
+        return fetch(`https://www.googleapis.com/youtube/v3/playlistItems?part=snippet&playlistId=${uploads}&maxResults=${MAX}&key=${API_KEY}`).then(res=>res.json());
       })
-      .then(res=>res.json())
       .then(list=>{
         if(!list.items || !list.items.length) throw new Error('No videos found');
         container.innerHTML = '';
@@ -208,7 +214,7 @@
       })
       .catch(err=>{
         container.innerHTML = '<p style="color:#ccc">Could not load videos: '+(err.message||err) +'.</p>' +
-          '<p style="color:#ccc">Fallback: <a href="https://www.youtube.com/channel/'+CHANNEL_ID+'" target="_blank">Visit channel</a></p>';
+          '<p style="color:#ccc">Fallback: <a href="https://www.youtube.com/channel/'+CHANNEL_ID+'" target="_blank" rel="noopener noreferrer">Visit channel</a></p>';
       });
   })();
 
