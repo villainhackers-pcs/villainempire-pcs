@@ -3,6 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="google-adsense-account" content="ca-pub-4299674382336569">
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4299674382336569" crossorigin="anonymous"></script>
     <title>VILLAIN Linux - Graphical Interface</title>
     <style>
         * {
@@ -49,6 +51,12 @@
             background: linear-gradient(135deg, rgba(255, 0, 0, 0.1), rgba(100, 0, 0, 0.1));
             border-bottom: 3px solid #ff0000;
             box-shadow: 0 0 30px rgba(255, 0, 0, 0.2);
+        }
+
+        header p { 
+            color: #2803ff; 
+            font-size: 1.2em; 
+            margin-top: 10px;
         }
 
         h1 {
@@ -552,6 +560,23 @@
             .desktop-icons { grid-template-columns: repeat(auto-fit, minmax(60px, 1fr)); }
             .tool-grid { grid-template-columns: repeat(auto-fit, minmax(100px, 1fr)); }
         }
+
+        /* Additional Classes */
+        .header-subtitle { color:#2803ff; font-size:1.2em; margin-top:10px; }
+        .boot-loading { font-size:0.9em; color:#ff0000; }
+        .dashboard-intro { color:#32d9ff; margin-bottom:20px; }
+        .tool-description { font-size:0.8em; color:#00aa00; margin-top:8px; }
+        .metasploit-output { background:rgba(0,0,0,0.5); padding:10px; border-radius:3px; margin-bottom:10px; }
+        .metasploit-output .line { margin:5px 0; }.metasploit-green { color:#00ff41; }.metasploit-cyan { color:#32d9ff; }.metasploit-darkgreen { color:#00aa00; }
+        .app-window-spaced { margin-top:20px; }
+        .burp-grid { display:grid; grid-template-columns:1fr 1fr; gap:15px; }
+        .burp-heading { color:#ff0000; font-weight:bold; margin-bottom:10px; }
+        .burp-panel { background:rgba(0,0,0,0.5); padding:10px; border-radius:3px; font-size:0.9em; border:1px solid #ff0000; }
+        .scope-line { color:#00ff00; }.high-result { color:#ff0000; }.medium-result { color:#ffaa00; }.low-result { color:#00ff00; }
+        .notification-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:15px; }
+        .notification-card { padding:15px; border-radius:5px; }.notification-red { background:rgba(255,0,0,0.1); border:1px solid #ff0000; }.notification-yellow { background:rgba(255,170,0,0.1); border:1px solid #ffaa00; }
+        .notification-green { color:#00ff00; font-weight:bold; }.notification-yellow-text { color:#ffaa00; font-weight:bold; }.notification-detail-red { color:#ff0000; font-size:0.9em; margin-top:5px; }.notification-detail-green { color:#00ff00; font-size:0.9em; margin-top:5px; }
+        .contact-heading { text-align:center; }.owner-details { margin-top:15px; font-size:0.9em; color:#00ff00; }.owner-detail-line { margin:10px 0; }
     </style>
 </head>
 <body>
@@ -567,7 +592,7 @@
 
     <header>
         <h1>VILLAIN  - GRAPHICAL INTERFACE</h1>
-        <p style="color: #2803ff; font-size: 1.2em; margin-top: 10px;">Professional Penetration Testing Platform</p>
+        <p class="header-subtitle">Professional Penetration Testing Platform</p>
     </header>
 
     <div class="container">
@@ -577,7 +602,7 @@
             <div class="boot-screen">
                 <div class="boot-logo">🥷 VILLAIN LINUX</div>
                 <div class="boot-text">INITIALIZING PENETRATION TESTING ENVIRONMENT...</div>
-                <div class="boot-text" style="font-size: 0.9em; color: #ff0000;">Loading Offensive Security Suite</div>
+                <div class="boot-text boot-loading">Loading Offensive Security Suite</div>
                 <div class="boot-bar">
                     <div class="boot-progress"></div>
                 </div>
@@ -662,67 +687,67 @@
         <!-- Tools Dashboard -->
         <section>
             <h2>🎯 Security Tools Dashboard</h2>
-            <p style="color: #32d9ff; margin-bottom: 20px;">Quick access to essential penetration testing and security tools:</p>
+            <p class="dashboard-intro">Quick access to essential penetration testing and security tools:</p>
             <div class="tool-grid">
                 <div class="tool-card">
                     <div class="tool-icon">🔍</div>
                     <div class="tool-name">Nmap</div>
-                    <p style="font-size: 0.8em; color: #00aa00; margin-top: 8px;">Network Scanning</p>
+                    <p class="tool-description">Network Scanning</p>
                 </div>
                 <div class="tool-card">
                     <div class="tool-icon">🎯</div>
                     <div class="tool-name">Metasploit</div>
-                    <p style="font-size: 0.8em; color: #00aa00; margin-top: 8px;">Exploitation</p>
+                    <p class="tool-description">Exploitation</p>
                 </div>
                 <div class="tool-card">
                     <div class="tool-icon">🔐</div>
                     <div class="tool-name">Burp Suite</div>
-                    <p style="font-size: 0.8em; color: #00aa00; margin-top: 8px;">Web Testing</p>
+                    <p class="tool-description">Web Testing</p>
                 </div>
                 <div class="tool-card">
                     <div class="tool-icon">🌐</div>
                     <div class="tool-name">Wireshark</div>
-                    <p style="font-size: 0.8em; color: #00aa00; margin-top: 8px;">Network Analysis</p>
+                    <p class="tool-description">Network Analysis</p>
                 </div>
                 <div class="tool-card">
                     <div class="tool-icon">🔑</div>
                     <div class="tool-name">Hashcat</div>
-                    <p style="font-size: 0.8em; color: #00aa00; margin-top: 8px;">Password Cracking</p>
+                    <p class="tool-description">Password Cracking</p>
                 </div>
                 <div class="tool-card">
                     <div class="tool-icon">📊</div>
                     <div class="tool-name">Volatility</div>
-                    <p style="font-size: 0.8em; color: #00aa00; margin-top: 8px;">Memory Forensics</p>
+                    <p class="tool-description">Memory Forensics</p>
                 </div>
                 <div class="tool-card">
                     <div class="tool-icon">🛡️</div>
                     <div class="tool-name">Snort</div>
-                    <p style="font-size: 0.8em; color: #00aa00; margin-top: 8px;">IDS/IPS</p>
+                    <p class="tool-description">IDS/IPS</p>
                 </div>
                 <div class="tool-card">
                     <div class="tool-icon">🔨</div>
                     <div class="tool-name">Aircrack-ng</div>
-                    <p style="font-size: 0.8em; color: #00aa00; margin-top: 8px;">Wireless Testing</p>
+                    <p class="tool-description">Wireless Testing</p>
                 </div>
                 <div class="tool-card">
                     <div class="tool-icon">📁</div>
                     <div class="tool-name">Autopsy</div>
-                    <p style="font-size: 0.8em; color: #00aa00; margin-top: 8px;">Digital Forensics</p>
+                    <p class="tool-description">Digital Forensics</p>
                 </div>
                 <div class="tool-card">
                     <div class="tool-icon">⚡</div>
                     <div class="tool-name">SQLmap</div>
-                    <p style="font-size: 0.8em; color: #00aa00; margin-top: 8px;">SQL Injection</p>
+                    <p class="tool-description">SQL Injection</p>
                 </div>
                 <div class="tool-card">
                     <div class="tool-icon">🎓</div>
                     <div class="tool-name">Ghidra</div>
-                    <p style="font-size: 0.8em; color: #00aa00; margin-top: 8px;">Reverse Engineering</p>
+                    <p class="tool-description">Reverse Engineering</p>
                 </div>
                 <div class="tool-card">
                     <div class="tool-icon">🌍</div>
                     <div class="tool-name">TheHarvester</div>
-                    <p style="font-size: 0.8em; color: #00aa00; margin-top: 8px;">OSINT</p>
+                    <p class="tool-description">OSINT</p>
                 </div>
             </div>
         </section>
@@ -842,18 +867,16 @@
                         <div class="app-btn">✕</div>
                     </div>
                 </div>
-                <div class="app-content">
-                    <div style="background: rgba(0,0,0,0.5); padding: 10px; border-radius: 3px; margin-bottom: 10px;">
-                        <div style="color: #00ff41; margin: 5px 0;">msf6 exploit(windows/smb/ms17_010_eternalblue) ></div>
-                        <div style="color: #32d9ff; margin: 5px 0;">set RHOSTS 192.168.1.100</div>
-                        <div style="color: #00aa00; margin: 5px 0;">RHOSTS => 192.168.1.100</div>
-                        <div style="color: #32d9ff; margin: 5px 0;">exploit</div>
-                        <div style="color: #00aa00; margin: 5px 0;">✓ Exploitation successful!</div>
-                    </div>
+                <div class="app-content metasploit-output">
+                    <div class="line metasploit-green">msf6 exploit(windows/smb/ms17_010_eternalblue) &gt;</div>
+                    <div class="line metasploit-cyan">set RHOSTS 192.168.1.100</div>
+                    <div class="line metasploit-darkgreen">RHOSTS =&gt; 192.168.1.100</div>
+                    <div class="line metasploit-cyan">exploit</div>
+                    <div class="line metasploit-darkgreen">✓ Exploitation successful!</div>
                 </div>
             </div>
 
-            <div class="app-window" style="margin-top: 20px;">
+            <div class="app-window app-window-spaced">
                 <div class="app-header">
                     <div>
                         <span class="app-icon">🔐</span>
@@ -866,21 +889,21 @@
                     </div>
                 </div>
                 <div class="app-content">
-                    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 15px;">
+                    <div class="burp-grid">
                         <div>
-                            <div style="color: #ff0000; font-weight: bold; margin-bottom: 10px;">🎯 Target Scope</div>
-                            <div style="background: rgba(0,0,0,0.5); padding: 10px; border-radius: 3px; font-size: 0.9em; border: 1px solid #ff0000;">
-                                <div style="color: #00ff00;">🞂 http://target.com</div>
-                                <div style="color: #00ff00;">🞂 https://api.target.com</div>
-                                <div style="color: #00ff00;">🞂 https://admin.target.com</div>
+                            <div class="burp-heading">🎯 Target Scope</div>
+                            <div class="burp-panel">
+                                <div class="scope-line">🞂 http://target.com</div>
+                                <div class="scope-line">🞂 https://api.target.com</div>
+                                <div class="scope-line">🞂 https://admin.target.com</div>
                             </div>
                         </div>
                         <div>
-                            <div style="color: #ff0000; font-weight: bold; margin-bottom: 10px;">📄 Scan Results</div>
-                            <div style="background: rgba(0,0,0,0.5); padding: 10px; border-radius: 3px; font-size: 0.9em; border: 1px solid #ff0000;">
-                                <div style="color: #ff0000;">🔴 High: SQL Injection (5)</div>
-                                <div style="color: #ffaa00;">🟡 Medium: XSS (12)</div>
-                                <div style="color: #00ff00;">🟢 Low: Info Disclosure (3)</div>
+                            <div class="burp-heading">📄 Scan Results</div>
+                            <div class="burp-panel">
+                                <div class="high-result">🔴 High: SQL Injection (5)</div>
+                                <div class="medium-result">🟡 Medium: XSS (12)</div>
+                                <div class="low-result">🟢 Low: Info Disclosure (3)</div>
                             </div>
                         </div>
                     </div>
@@ -891,54 +914,54 @@
         <!-- System Tray -->
         <section>
             <h2>🔔 System Tray & Notifications</h2>
-            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 15px;">
-                <div style="background: rgba(255,0,0,0.1); border: 1px solid #ff0000; padding: 15px; border-radius: 5px;">
-                    <div style="color: #00ff00; font-weight: bold;">✓ All Systems Online</div>
-                    <div style="color: #ff0000; font-size: 0.9em; margin-top: 5px;">Network, Firewall, IDS Active</div>
+            <div class="notification-grid">
+                <div class="notification-card notification-red">
+                    <div class="notification-green">✓ All Systems Online</div>
+                    <div class="notification-detail-red">Network, Firewall, IDS Active</div>
                 </div>
-                <div style="background: rgba(255,170,0,0.1); border: 1px solid #ffaa00; padding: 15px; border-radius: 5px;">
-                    <div style="color: #ffaa00; font-weight: bold;">⚠️ Update Available</div>
-                    <div style="color: #00ff00; font-size: 0.9em; margin-top: 5px;">Security patches: 5 pending</div>
+                <div class="notification-card notification-yellow">
+                    <div class="notification-yellow-text">⚠️ Update Available</div>
+                    <div class="notification-detail-green">Security patches: 5 pending</div>
                 </div>
-                <div style="background: rgba(255,0,0,0.1); border: 1px solid #ff0000; padding: 15px; border-radius: 5px;">
-                    <div style="color: #00ff00; font-weight: bold;">📊 System Status</div>
-                    <div style="color: #ff0000; font-size: 0.9em; margin-top: 5px;">CPU: 22% | RAM: 38% | Disk: 58%</div>
+                <div class="notification-card notification-red">
+                    <div class="notification-green">📊 System Status</div>
+                    <div class="notification-detail-red">CPU: 22% | RAM: 38% | Disk: 58%</div>
                 </div>
             </div>
         </section>
 
         <!-- Footer with Contact -->
         <section>
-            <h2 style="text-align: center;">📧 Contact & Community</h2>
+            <h2 class="contact-heading">📧 Contact & Community</h2>
             <div class="owner-card">
-                <img src="https://github.com/villainhackers-pcs/villainempire-pcs/blob/main/owner2.jpg" alt="Owner" class="owner-image">
+                <img src="owner%20(2).JPG" alt="Owner" class="owner-image">
                 <div class="owner-name">PREMCHANDRA SINGH JATAV</div>
                 <div class="owner-title">VILLAIN Linux Penetration Tester & Security Specialist</div>
-                <div style="margin-top: 15px; font-size: 0.9em; color: #00ff00;">
-                    <div style="margin: 10px 0;">🎓 Ethical Hacker | Offensive Security Expert</div>
-                    <div style="margin: 10px 0;">💻 Penetration Testing Professional | Open Source Contributor</div>
+                <div class="owner-details">
+                    <div class="owner-detail-line">🎓 Ethical Hacker | Offensive Security Expert</div>
+                    <div class="owner-detail-line">💻 Penetration Testing Professional | Open Source Contributor</div>
                 </div>
             </div>
 
             <div class="contact-grid">
                 <div class="contact-box">
                     <h3>📧 Email</h3>
-                    <a href="mailto: villainhackingindustry@gmail.com"> Mr. PCS Jatav</a>
+                    <a href="mailto:villainhackingindustry@gmail.com"> Mr. PCS Jatav</a>
                 </div>
                 <div class="contact-box">
                     <h3>💬 WhatsApp Community</h3>
-                    <a href="https://chat.whatsapp.com/CBvP9TWgeMeC0PoM2JlXer" target="_blank">Join Community Group</a>
-                    <a href="https://chat.whatsapp.com/CBvP9TWgeMeC0PoM2JlXer" target="_blank">👥 Always active member</a>
+                    <a href="https://chat.whatsapp.com/CBvP9TWgeMeC0PoM2JlXer" target="_blank" rel="noopener noreferrer">Join Community Group</a>
+                    <a href="https://chat.whatsapp.com/CBvP9TWgeMeC0PoM2JlXer" target="_blank" rel="noopener noreferrer">👥 Always active member</a>
                 </div>
                 <div class="contact-box">
                     <h3>▶️ YouTube</h3>
-                    <a href="https://www.youtube.com/channel/UClk16hQnwL6N2Nr0Et4pWaQ" target="_blank">Subscribe Channel</a>
-                    <a href="https://www.youtube.com/channel/UClk16hQnwL6N2Nr0Et4pWaQ" target="_blank">📹 Tutorials & Demos</a>
+                    <a href="https://www.youtube.com/channel/UClk16hQnwL6N2Nr0Et4pWaQ" target="_blank" rel="noopener noreferrer">Subscribe Channel</a>
+                    <a href="https://www.youtube.com/channel/UClk16hQnwL6N2Nr0Et4pWaQ" target="_blank" rel="noopener noreferrer">📹 Tutorials & Demos</a>
                 </div>
                 <div class="contact-box">
                     <h3>📱 Instagram</h3>
-                    <a href="https://www.instagram.com/mr_devil_villain_/" target="_blank">Follow Account</a>
-                    <a href="https://www.instagram.com/mr_devil_villain_/" target="_blank"> 🪄 Daily Updates</a>
+                    <a href="https://www.instagram.com/mr_devil_villain_/" target="_blank" rel="noopener noreferrer">Follow Account</a>
+                    <a href="https://www.instagram.com/mr_devil_villain_/" target="_blank" rel="noopener noreferrer"> 🪄 Daily Updates</a>
                 </div>
             </div>
         </section>
